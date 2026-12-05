@@ -1,7 +1,6 @@
 # Hi there, I'm Akash Kumar Mahto 👋
 
-🎓 BCA ('26)
-💻 Fresher passionate about software development & data
+🎓 BCA ('26) Fresher passionate about software development & data
 
 ###  What I'm Exploring
 -  **Python** development & automation
