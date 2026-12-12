@@ -1,6 +1,6 @@
 # Hi there, I'm Akash Kumar Mahto 👋
 
-**Software & Backend Developer** | BCA ('26) · Ranchi, India  
+**Software & Backend Developer** | BCA ('26) ·
 *Open to Software & Backend Engineering roles*
 
 I engineer reliable backend APIs, relational data models, and full-stack web applications using **Python, Django, PostgreSQL, TypeScript, and React**—turning business requirements into production-ready software.
